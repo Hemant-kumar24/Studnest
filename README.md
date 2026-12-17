@@ -2059,7 +2059,7 @@ Install:
 ## Clone the project
 ```bash
 
-git clone <your-repository-url>
+git clone https://github.com/Hemant-kumar24/Studnest
 
 cd StudNest
 
